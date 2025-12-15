@@ -1,5 +1,7 @@
 # AHK Smooth Scroll (AutoHotkey v2)
 
+平常用MAC比较多，切换到Win上的时候，很多软件都没有平滑滚动，尤其是在Win10上，是非常糟糕的。于是找了不少这样的工具，但是基本都是收费的。随即萌生了用AHK写一个的念头。
+
 AutoHotkey v2 像素级平滑滚动脚本：按小步增量发送 WM_MOUSEWHEEL/WM_MOUSEHWHEEL，支持垂直与水平滚动，并提供滚动速度、滚动加速度、每次滚动行数等参数调节。
 
 ## 特性
